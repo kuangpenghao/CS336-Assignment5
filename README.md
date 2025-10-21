@@ -14,6 +14,8 @@ As in previous assignments, we use `uv` to manage dependencies.
 
 1. Install all packages except `flash-attn`, then all packages (`flash-attn` is weird)
 ```
+export UV_INDEX_URL=https://pypi.tuna.tsinghua.edu.cn/simple
+export UV_EXTRA_INDEX_URL=https://pypi.tuna.tsinghua.edu.cn/simple
 uv sync --no-install-package flash-attn
 uv sync
 ```
@@ -21,6 +23,8 @@ uv sync
 2. Run unit tests:
 
 ``` sh
+export UV_INDEX_URL=https://pypi.tuna.tsinghua.edu.cn/simple
+export UV_EXTRA_INDEX_URL=https://pypi.tuna.tsinghua.edu.cn/simple
 uv run pytest
 ```
 
